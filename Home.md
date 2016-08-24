@@ -1,5 +1,24 @@
+# Road Map
+- Import Web Audio API
+- Get sound via microphone
+- Play that sound
+- Try Google's material view css and materialize and bootstrap material design
+- Write sound into a 5 min buffer
+- Visualize that buffer
+- .
+- For pitch tracker visualization: Start from right side. Shift towards left with each new window.
+
 # Development Resources
 
+- CSS
+    - [Material Design Lite](https://getmdl.io/)
+    - [Documentation \- Materialize](http://materializecss.com/)
+    - [Material Design for Bootstrap](http://fezvrasta.github.io/bootstrap-material-design/)
+    - .
+    - [Metro UI CSS \- The front\-end framework for developing projects on the web in Windows Metro Style](http://metroui.org.ua/) Microsoft's style
+    - [Welcome \- Polymer 1\.0](https://docs-05-dot-polymer-project.appspot.com/1.0/) Google's advanced component framework
+    - [HTML KickStart HTML Elements & Documentation](http://www.99lime.com/elements/)
+    - [Pure](http://purecss.io/)
 - Development tools
     - [Browserify](http://browserify.org/)
     - [Babel · The compiler for writing next generation JavaScript](https://babeljs.io/)
