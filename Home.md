@@ -2,14 +2,18 @@
 - Import Web Audio API
 - Get sound via microphone
 - Play that sound
+- Look at [AnalyserNode \- Web APIs \| MDN](https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode). I guess that's the way of having a buffer to visualize and do FFT etc.
 - Try Google's material view css and materialize and bootstrap material design
-- Write sound into a 5 min buffer
+- Write sound into a 5 sec buffer
 - Visualize that buffer
 - .
 - For pitch tracker visualization: Start from right side. Shift towards left with each new window.
 
 # Development Resources
 
+- Web Audio API (WAA)
+    - [Web Audio API \- Web APIs \| MDN](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
+    - [Web Audio API](https://webaudio.github.io/web-audio-api/) (W3C Editor's Draft)
 - CSS
     - [Material Design Lite](https://getmdl.io/)
     - [Documentation \- Materialize](http://materializecss.com/)
@@ -19,6 +23,8 @@
     - [Welcome \- Polymer 1\.0](https://docs-05-dot-polymer-project.appspot.com/1.0/) Google's advanced component framework
     - [HTML KickStart HTML Elements & Documentation](http://www.99lime.com/elements/)
     - [Pure](http://purecss.io/)
+    - .
+    - [Comparison between Bootstrap and Material Design frameworks \- User Experience Stack Exchange](http://ux.stackexchange.com/questions/78450/comparison-between-bootstrap-and-material-design-frameworks)
 - Development tools
     - [Browserify](http://browserify.org/)
     - [Babel · The compiler for writing next generation JavaScript](https://babeljs.io/)
