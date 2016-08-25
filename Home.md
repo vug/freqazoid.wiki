@@ -38,10 +38,14 @@
         - Babel needs a preset to be installed `npm install --save-dev babel-preset-es2015`
         - [uglify\-js](https://www.npmjs.com/package/uglify-js) can't process es6. In release build the order of node development scripts should be `browserify > babel > uglify`.
         - .babelrc is not working when babel is piped in between. Instead use `--presets es2015` option.
+        - When using watchify if you want to have some global variables in browser's developer console use `global` keyword(?) `global.global_variable_name = a_variable;`.
 
 ## Misc
 
 - [ECMAScript 6 in WebStorm: Transpiling \| WebStorm Blog](https://blog.jetbrains.com/webstorm/2015/05/ecmascript-6-in-webstorm-transpiling/) File Watcher, Babel stuff for Pycharm.
+- [for\.\.\.in \- JavaScript \| MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
+- [Boolean \- JavaScript \| MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+- [Google JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml#Strings)
 
 
 [[Old Home]]
