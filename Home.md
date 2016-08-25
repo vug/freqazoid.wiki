@@ -1,6 +1,7 @@
 # Road Map
 - Work on system design. How to separate different functionalities into different classes etc.
 - Have an oscilloscope class
+- Have a spectrogram class
 - Try Google's material view css and materialize and bootstrap material design
 - .
 - For pitch tracker visualization: Start from right side. Shift towards left with each new window.
