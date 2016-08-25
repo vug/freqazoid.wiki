@@ -1,16 +1,24 @@
 # Road Map
-- Import Web Audio API
-- Get sound via microphone
-- Play that sound
-- Look at [AnalyserNode \- Web APIs \| MDN](https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode). I guess that's the way of having a buffer to visualize and do FFT etc.
+- Work on system design. How to separate different functionalities into different classes etc.
+- Have an oscilloscope class
 - Try Google's material view css and materialize and bootstrap material design
-- Write sound into a 5 sec buffer
-- Visualize that buffer
 - .
 - For pitch tracker visualization: Start from right side. Shift towards left with each new window.
 
+## Done
+- Import Web Audio API
+- Get sound via microphone. `navigator.getUserMedia()`
+- Play that sound
+- Look at [AnalyserNode \- Web APIs \| MDN](https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode). I guess that's the way of having a buffer to visualize and do FFT etc.
+
 # Development Resources
 
+- Examples
+    - [Audio Visualisation with the Web Audio API](http://fourthof5.com/audio-visualisation-with-the-web-audio-api)
+    - [Web Audio tuner \- Microsoft Edge Development](https://developer.microsoft.com/en-us/microsoft-edge/testdrive/demos/webaudiotuner/)
+    - [Record, Play, Download Microphone Sound With HTML5 \- Subin's Blog](http://subinsb.com/html5-record-mic-voice)
+    - [Microphone \- Microsoft Edge Development](https://developer.microsoft.com/en-us/microsoft-edge/testdrive/demos/microphone/) !
+        - [Demos/microphone at master · MicrosoftEdge/Demos](https://github.com/MicrosoftEdge/Demos/tree/master/microphone)
 - Web Audio API (WAA)
     - [Web Audio API \- Web APIs \| MDN](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
     - [Web Audio API](https://webaudio.github.io/web-audio-api/) (W3C Editor's Draft)
@@ -46,6 +54,6 @@
 - [for\.\.\.in \- JavaScript \| MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
 - [Boolean \- JavaScript \| MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
 - [Google JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml#Strings)
-
+- [Canvas API \- Web APIs \| MDN](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 
 [[Old Home]]
