@@ -43,11 +43,12 @@
     - [Starting the frameworkless JS project](http://codeofrob.com/entries/starting-the-frameworkless-js-project.html)
     - [Using browserify and watchify to improve your client\-side\-javascript workflow — /var/](https://spapas.github.io/2015/05/27/using-browserify-watchify/) Great explanation of browserify, uglify pipeline.
     - [NPM is an amazing build tool \| Lucas Reis' Blog](http://lucasmreis.github.io/blog/npm-is-an-amazing-build-tool/) Information about browserification of html and css files too.
-    - Random wisdom:
-        - Babel needs a preset to be installed `npm install --save-dev babel-preset-es2015`
-        - [uglify\-js](https://www.npmjs.com/package/uglify-js) can't process es6. In release build the order of node development scripts should be `browserify > babel > uglify`.
-        - .babelrc is not working when babel is piped in between. Instead use `--presets es2015` option.
-        - When using watchify if you want to have some global variables in browser's developer console use `global` keyword(?) `global.global_variable_name = a_variable;`.
+## Random wisdom:
+    - Babel needs a preset to be installed `npm install --save-dev babel-preset-es2015`
+    - [uglify\-js](https://www.npmjs.com/package/uglify-js) can't process es6. In release build the order of node development scripts should be `browserify > babel > uglify`.
+    - .babelrc is not working when babel is piped in between. Instead use `--presets es2015` option.
+    - When using watchify if you want to have some global variables in browser's developer console use `global` keyword(?) `global.global_variable_name = a_variable;`.
+    - [Material Design Lite](https://getmdl.io/styles/index.html) Font sizes for headers
 
 ## Misc
 
