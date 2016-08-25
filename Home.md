@@ -49,6 +49,7 @@
     - .babelrc is not working when babel is piped in between. Instead use `--presets es2015` option.
     - When using watchify if you want to have some global variables in browser's developer console use `global` keyword(?) `global.global_variable_name = a_variable;`.
     - [Material Design Lite](https://getmdl.io/styles/index.html) Font sizes for headers
+    - [kirupa\.com \- Resizing the HTML Canvas Element](https://www.kirupa.com/html5/resizing_html_canvas_element.htm)
 
 ## Misc
 
