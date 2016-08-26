@@ -45,6 +45,7 @@
     - [Starting the frameworkless JS project](http://codeofrob.com/entries/starting-the-frameworkless-js-project.html)
     - [Using browserify and watchify to improve your client\-side\-javascript workflow — /var/](https://spapas.github.io/2015/05/27/using-browserify-watchify/) Great explanation of browserify, uglify pipeline.
     - [NPM is an amazing build tool \| Lucas Reis' Blog](http://lucasmreis.github.io/blog/npm-is-an-amazing-build-tool/) Information about browserification of html and css files too.
+
 ## Random wisdom:
     - Babel needs a preset to be installed `npm install --save-dev babel-preset-es2015`
     - [uglify\-js](https://www.npmjs.com/package/uglify-js) can't process es6. In release build the order of node development scripts should be `browserify > babel > uglify`.
@@ -52,6 +53,8 @@
     - When using watchify if you want to have some global variables in browser's developer console use `global` keyword(?) `global.global_variable_name = a_variable;`.
     - [Material Design Lite](https://getmdl.io/styles/index.html) Font sizes for headers
     - [kirupa\.com \- Resizing the HTML Canvas Element](https://www.kirupa.com/html5/resizing_html_canvas_element.htm)
+    - Deploy to `gh-pages` from a `dist` folder on the master branch. Useful for use with [yeoman](http://yeoman.io). https://gist.github.com/cobyism/4730490
+    - [L33T\-KR3W/push\-dir: Push the contents of a directory to a remote branch](https://github.com/L33T-KR3W/push-dir)
 
 ## Misc
 
