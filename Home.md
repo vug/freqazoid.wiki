@@ -1,12 +1,17 @@
+# Deploy to GitHub Pages
+
+To deploy to GitHub Pages run `npm run deploy`. It uses the small useful script [L33T\-KR3W/push\-dir: Push the contents of a directory to a remote branch](https://github.com/L33T-KR3W/push-dir).
+
 # Road Map
 - Work on system design. How to separate different functionalities into different classes etc.
 - Have an oscilloscope class
 - Have a spectrogram class
-- Try Google's material view css and materialize and bootstrap material design
 - .
 - For pitch tracker visualization: Start from right side. Shift towards left with each new window.
 
 ## Done
+- Trigger based on zero-crossing
+- Try Google's material view css and materialize and bootstrap material design
 - Import Web Audio API
 - Get sound via microphone. `navigator.getUserMedia()`
 - Play that sound
